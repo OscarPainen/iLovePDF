@@ -1,0 +1,32 @@
+# Entorno Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Build de PyInstaller
+build/
+dist/
+*.spec
+
+# Binarios y ejecutables generados
+*.exe
+*.app
+*.dmg
+
+# Temporales y outputs de prueba
+*.pdf
+temp/
+tmp/
+test_files/
+*_unificado.pdf
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

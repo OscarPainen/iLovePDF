@@ -1,0 +1,5 @@
+PySide6==6.11.1     # interfaz grafica (Qt)
+pypdf==6.14.2       # unir PDFs
+reportlab==4.4.4    # generar paginas separadoras
+py7zr==1.1.3        # soporte .7z
+rarfile==4.2        # soporte .rar (requiere binario 'unrar' en el sistema)
